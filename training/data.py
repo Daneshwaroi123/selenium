@@ -1,4 +1,4 @@
-num = 4
+num = 9
 if num % 2==0:
     print("even")
 else:
